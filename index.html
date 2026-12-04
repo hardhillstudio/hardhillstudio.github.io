@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hard Hill Studio</title>
-  <meta name="description" content="Hard Hill Studio develops mobile apps.">
+  <meta name="description" content="Hard Hill Studio develops mobile apps, including PapersGone, a receipt and invoice scanner, and Fork Buddy, an AI calorie and macro tracker.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#3E7CB8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16181C" media="(prefers-color-scheme: dark)">
@@ -16,21 +16,22 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hard Hill Studio">
   <meta property="og:title" content="Hard Hill Studio">
-  <meta property="og:description" content="Hard Hill Studio develops mobile apps.">
+  <meta property="og:description" content="Hard Hill Studio develops mobile apps, including PapersGone, a receipt and invoice scanner, and Fork Buddy, an AI calorie and macro tracker.">
   <meta property="og:url" content="https://hardhillstudio.com/">
   <meta property="og:image" content="https://hardhillstudio.com/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Hard Hill Studio — We develop mobile apps.">
+  <meta property="og:image:alt" content="Hard Hill Studio — Real-world apps you always dreamed about.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Hard Hill Studio">
-  <meta name="twitter:description" content="Hard Hill Studio develops mobile apps.">
+  <meta name="twitter:description" content="Hard Hill Studio develops mobile apps, including PapersGone, a receipt and invoice scanner, and Fork Buddy, an AI calorie and macro tracker.">
   <meta name="twitter:image" content="https://hardhillstudio.com/assets/og.png">
   <link rel="preload" href="assets/fonts/Outfit-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
+  <a class="skip" href="#content">Skip to content</a>
+  <main class="home-main" id="content">
     <div class="sky" aria-hidden="true">
       <svg class="ridges" viewBox="0 0 1440 200" preserveAspectRatio="none" focusable="false">
         <path class="ridge-back" d="M0 120 C 180 80, 320 150, 520 110 C 720 70, 900 145, 1120 105 C 1280 80, 1380 130, 1440 115 L 1440 200 L 0 200 Z"/>
@@ -38,20 +39,49 @@
       </svg>
     </div>
 
-    <div class="panel">
+    <div class="hero">
       <h1>
         <picture>
           <source srcset="assets/logo-8b-on-dark.png" media="(prefers-color-scheme: dark)">
           <img src="assets/logo-8b-on-light.png" alt="Hard Hill Studio" width="2000" height="509">
         </picture>
       </h1>
-      <p class="tagline">We develop mobile apps.</p>
-      <!-- TODO: replace hello@hardhillstudio.com with the real inbox once the domain and mailbox are set up. Do not use a personal email. -->
-      <p class="contact"><a href="mailto:hello@hardhillstudio.com">hello@hardhillstudio.com</a></p>
+      <p class="tagline">Real-world apps you always dreamed about.</p>
+      <p class="intro">We make iPhone apps for everyday tasks. Two are on the way.</p>
+      <!-- TODO: replace mobile@hardhillstudio.com with the real inbox once the mailbox is set up. Do not use a personal email. -->
+      <p class="contact"><a href="mailto:mobile@hardhillstudio.com">mobile@hardhillstudio.com</a></p>
     </div>
+
+    <section class="products" aria-label="Our apps">
+      <a class="card" href="papersgone/">
+        <div class="card-media">
+          <img class="app-icon" src="assets/papersgone/icon-256.png" srcset="assets/papersgone/icon-256.png 256w, assets/papersgone/icon-512.png 512w" sizes="88px" width="256" height="256" alt="PapersGone app icon: a receipt folded as a paper plane, on a mint-green background">
+        </div>
+        <div>
+          <p class="card-kicker">Receipt and invoice scanner</p>
+          <h2>PapersGone</h2>
+          <p class="card-tag">Scan the receipt. Shred the paper.</p>
+          <p class="card-desc">An iPhone app that scans receipts and invoices into trails you can search, export and file.</p>
+        </div>
+        <p class="card-more">Learn more</p>
+      </a>
+
+      <a class="card" href="forkbuddy/">
+        <div class="card-media">
+          <img class="card-shot" src="assets/forkbuddy/meal-result.webp" width="900" height="1309" alt="Fork Buddy photo estimate, showing an editable ingredient list and a calorie range">
+        </div>
+        <div>
+          <p class="card-kicker">AI calorie and macro tracker</p>
+          <h2>Fork Buddy</h2>
+          <p class="card-tag">Snap, log, eat, repeat.</p>
+          <p class="card-desc">An iOS food diary for logging meals, macros, water and weight. No account and no ads.</p>
+        </div>
+        <p class="card-more">Learn more</p>
+      </a>
+    </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>© 2026 Hard Hill Studio</p>
   </footer>
 </body>

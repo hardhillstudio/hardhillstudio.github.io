@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fork Buddy Privacy Policy — Hard Hill Studio</title>
+  <meta name="description" content="How Fork Buddy handles your data: no account, no ads, a diary that stays on your iPhone, and optional Apple Health and barcode lookups.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#3E7CB8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181C" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://hardhillstudio.com/forkbuddy/privacy/">
+  <link rel="icon" href="../../assets/favicon.ico" sizes="any">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" sizes="180x180">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hard Hill Studio">
+  <meta property="og:title" content="Fork Buddy Privacy Policy — Hard Hill Studio">
+  <meta property="og:description" content="How Fork Buddy handles your data: no account, no ads, a diary that stays on your iPhone, and optional Apple Health and barcode lookups.">
+  <meta property="og:url" content="https://hardhillstudio.com/forkbuddy/privacy/">
+  <meta property="og:image" content="https://hardhillstudio.com/assets/forkbuddy/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fork Buddy — AI Calorie & Macro Tracker.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fork Buddy Privacy Policy — Hard Hill Studio">
+  <meta name="twitter:description" content="How Fork Buddy handles your data: no account, no ads, a diary that stays on your iPhone, and optional Apple Health and barcode lookups.">
+  <meta name="twitter:image" content="https://hardhillstudio.com/assets/forkbuddy/og.png">
+  <link rel="preload" href="../../assets/fonts/Outfit-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../../">
+      <picture>
+        <source srcset="../../assets/logo-8b-on-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="../../assets/logo-8b-on-light.png" alt="Hard Hill Studio" width="2000" height="509">
+      </picture>
+    </a>
+  </header>
+  <main class="page-main" id="content">
+    <article class="page">
+      <header class="page-header">
+        <p class="kicker">Fork Buddy</p>
+        <h1>Privacy policy</h1>
+        <p class="subtitle">Last updated: 3 December 2026</p>
+      </header>
+
+      <div class="prose">
+        <p>This policy describes what the current Fork Buddy iOS app collects, stores and sends. Some intended Pro photo-analysis behaviour is documented even though that service is not enabled yet.</p>
+
+        <h2>1. Who we are</h2>
+        <p>Fork Buddy is published by Hard Hill Studio.</p>
+        <p>Contact: <a href="mailto:mobile@hardhillstudio.com">mobile@hardhillstudio.com</a>.</p>
+
+        <h2>2. This is not medical advice</h2>
+        <p>Fork Buddy provides estimates for everyday food and weight tracking. It does not provide medical advice and does not diagnose, treat or prevent any condition. Optional GLP-1 features are logging and reminders only; the app never suggests a dose or a change. Talk to a qualified professional before making significant diet changes, if you are pregnant, or if you have a medical condition or a history of eating disorders.</p>
+        <p>The app is intended for adults aged 18 and over.</p>
+
+        <h2>3. No account, no ads, no tracking</h2>
+        <p>You do not create a Fork Buddy account. The app does not include advertising, analytics or tracking SDKs in the current code. Apple’s privacy manifest sets tracking to false and lists no tracking domains.</p>
+        <p>We do not ask you for an email address inside the app. If you email us, we will have whatever you include in that message.</p>
+
+        <h2>4. What we store on your iPhone</h2>
+        <p>Almost all of your information stays on your device, in a local SwiftData store (not iCloud, based on the current entitlements). That includes:</p>
+        <ul>
+          <li><strong>Profile:</strong> date of birth (used to estimate energy needs), sex, height, weight, activity level, goal and goal weight, unit preferences, calorie and macro targets, and related settings.</li>
+          <li><strong>Food log:</strong> meal entries (name, amount, energy and macros, optional fibre/sugar/salt, optional calorie range, source, optional barcode).</li>
+          <li><strong>Weight and water</strong> entries.</li>
+          <li><strong>Saved meals and recipes.</strong></li>
+          <li><strong>Day-review records</strong> and <strong>snap-meal metadata</strong> (dates, status and text; not the photo itself).</li>
+          <li><strong>Optional GLP-1 mode (health data):</strong> medication name, dose as you typed it, injection site, notes, reminder schedules, and optional side-effect check-ins. This stays on the iPhone. You can export a medication CSV and a locally generated appointment summary; the app does not upload those.</li>
+        </ul>
+        <p>Other on-device storage:</p>
+        <ul>
+          <li><strong>Preferences</strong> in UserDefaults (including a cached photo-quota response once the photo service is on).</li>
+          <li>A <strong>widget</strong> snapshot in the app group UserDefaults (today’s totals and similar, not photos).</li>
+          <li>A <strong>barcode product cache</strong> (text only) in the app’s Application Support folder, written with Data Protection.</li>
+          <li>If the photo service is enabled, an <strong>App Attest key identifier</strong> in the Keychain on this device only (the Secure Enclave key itself never leaves the device).</li>
+        </ul>
+        <p>Uninstalling the app removes on-device data. You can also delete everything from Settings (this cannot be undone, so export first if you want a copy).</p>
+
+        <h2>5. Photos</h2>
+        <p>You can take a meal photo or scan a barcode with the camera. The app does not use your photo library in the current build (no photo-library usage string).</p>
+        <p><strong>Temporary “snap now, review later” storage:</strong> if you use this Pro flow, the top view and any optional side-view or leftovers photos are sanitized (downscaled and stripped of metadata, including location), then stored as encrypted temporary files in the app’s Caches folder. They are excluded from backup, are not placed in Photos, iCloud, the App Group or logs, and are deleted when you confirm the meal, when you reset all data, or automatically after at most six hours (also swept at launch and when the app goes to the background). After that, only the text estimate remains.</p>
+        <p><strong>Cloud photo analysis (Pro, not enabled in the current build):</strong> the client’s backend URL is unset, so the app makes no photo-analysis network call today. When that service is switched on, a Pro session will shrink the photo, strip metadata, and send it to our photo endpoint (designed as AWS Lambda in the EU, calling Amazon Bedrock with Claude Haiku in eu-west-1). Access is meant to be limited to Pro users, verified with App Attest and a signed App Store (StoreKit) transaction. The intended design is zero retention of images, prompts and model text on the server, with photos used only to return an editable ingredient list and a calorie range. Those production “zero retention” checks have not been verified on a live deployment. Daily and monthly photo limits will be enforced by that service once it is on. A heads-up is shown when two analyses remain for the day; there is no permanent on-screen counter.</p>
+        <p>Barcode scanning does not send a photo; see below.</p>
+
+        <h2>6. Network calls we make</h2>
+        <p>Today, the only first-party-triggered food network call in the shipping client path is:</p>
+        <ul>
+          <li><strong>Open Food Facts</strong> (<code>https://world.openfoodfacts.org/api/v2/product/…</code>), and only when you scan a barcode. The request includes the barcode number, a subset of product fields, and a User-Agent with the app name and version. It does not include your diary, name or profile. Results may be cached on the iPhone. Product images from Open Food Facts are not used. Open Food Facts is a third-party service (Open Database Licence) and may process the request outside your country.</li>
+        </ul>
+        <p>When Pro photo analysis is enabled, the app will also call our EU photo and session endpoints as described in section 5 (including language and time-zone headers used to format the response and quota reset time).</p>
+        <p><strong>Apple:</strong> if you connect Apple Health, data moves only between Fork Buddy and the Health app on the same iPhone. If you start or manage a Pro subscription, payment is handled by Apple (StoreKit / App Store). We do not receive your Apple Account password. When the photo service is on, a signed StoreKit transaction may be sent to our session endpoint to confirm Pro access.</p>
+        <p>There are no other analytics, crash-reporting or advertising endpoints in the app code.</p>
+
+        <h2>7. Apple Health (optional)</h2>
+        <p>Apple Health is off until you turn it on in Settings. Permission is requested only then.</p>
+        <ul>
+          <li><strong>Read:</strong> weight, steps and dietary water (from other apps; Fork Buddy’s own samples are skipped so they are not counted twice).</li>
+          <li><strong>Write:</strong> one daily total each for energy, protein, carbohydrate and fat, plus water logged in Fork Buddy.</li>
+        </ul>
+        <p>This data stays on the iPhone. You can turn the link off in Settings and change Health access in iOS Settings.</p>
+
+        <h2>8. Notifications (optional)</h2>
+        <p>If you choose them, the app can send local notifications: a reminder to review a snapped meal (30, 45 or 60 minutes later) and, in GLP-1 mode, dose reminders you set. Water reminders can also be enabled. These are scheduled on the device; we do not operate a push-notification server in the current code.</p>
+
+        <h2>9. How long we keep data</h2>
+        <ul>
+          <li>On-device diary and settings: until you delete them or uninstall the app.</li>
+          <li>Temporary meal photos: until you confirm, or at most six hours.</li>
+          <li>Barcode cache: until you reset data or uninstall.</li>
+          <li>Email you send to support: only as long as needed to respond and to meet legal obligations.</li>
+          <li>Intended server-side photo processing: no image retention (see section 5; this service is not live and has not yet been verified in production).</li>
+        </ul>
+
+        <h2>10. Your rights (GDPR)</h2>
+        <p>If the GDPR or similar laws apply, you may have the right to access, correct, delete, export (portability), restrict or object to certain processing, and to withdraw consent (for example, Apple Health or notifications) without affecting earlier lawful use.</p>
+        <p>Because the diary is stored on your iPhone, you can already:</p>
+        <ul>
+          <li><strong>Access and correct</strong> entries in the app;</li>
+          <li><strong>Export</strong> your food log and weights as CSV (and the medication log if GLP-1 mode is on) from Settings — export is available without a subscription and does not include photos;</li>
+          <li><strong>Delete</strong> all app data in Settings.</li>
+        </ul>
+        <p>For other requests, email <a href="mailto:mobile@hardhillstudio.com">mobile@hardhillstudio.com</a>. You may also complain to your local data protection authority.</p>
+        <p>Special-category health data (food, weight, optional medication and side-effect notes) is processed only to provide the app you asked for.</p>
+
+        <h2>11. International transfers</h2>
+        <p>On-device data is not sent to Hard Hill servers in the current build. Barcode lookups go to Open Food Facts, which may be outside the European Economic Area. When photo analysis is enabled, processing is intended to take place in the EU (eu-west-1, Ireland).</p>
+
+        <h2>12. Children</h2>
+        <p>Fork Buddy is for adults aged 18 and over. We do not knowingly collect data from children.</p>
+
+        <h2>13. Changes</h2>
+        <p>We will update this policy when the app’s behaviour changes (including when photo analysis is enabled) and post the new date here.</p>
+
+        <h2>Previous in-app summary (current build)</h2>
+        <p>The app’s About screen currently tells users: all data stays on this iPhone; no account and no server in this version; barcode lookups send only the barcode; temporary snap photos are encrypted and short-lived; Apple Health is optional and on-device only; no analytics, ads or tracking; CSV export and deletion are in Settings; estimates are not medical advice.</p>
+      </div>
+
+      <div class="page-links">
+        <p><a href="../">Fork Buddy</a> · <a href="../support/">Support</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Hard Hill Studio</p>
+  </footer>
+</body>
+</html>
